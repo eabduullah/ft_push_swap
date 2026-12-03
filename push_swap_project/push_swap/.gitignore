@@ -1,0 +1,16 @@
+# build output
+obj/
+*.o
+*.d
+push_swap
+checker
+
+# local test artifacts
+tests/args.txt
+tests/bench.txt
+*.log
+
+# editor / OS
+.vscode/
+.DS_Store
+*.swp
