@@ -84,7 +84,7 @@ void	print_bench(t_ctx *ctx, double disorder, t_strategy s);
 /* jaboulka - algos/                                                         */
 /* ------------------------------------------------------------------------ */
 void	normalize(t_ctx *ctx);				/* fills node->index (0..n-1) */
-void	small_sort(t_ctx *ctx);				/* 2 to 5 elements            */
+void	sort_small(t_ctx *ctx);				/* 2 to 5 elements            */
 void	sort_simple(t_ctx *ctx);			/* O(n^2)                     */
 void	sort_medium(t_ctx *ctx);			/* O(n*sqrt(n))               */
 void	sort_complex(t_ctx *ctx);			/* O(n log n)                 */
