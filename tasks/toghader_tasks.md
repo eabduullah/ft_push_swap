@@ -1,4 +1,4 @@
-# toghader_tasks.md — Shared work (eabdulla + jaboulka)
+# together_tasks.md — Shared work (eabdulla + jaboulka)
 
 Total deadline: **10 days**. This is everything we do together, so both of us understand the whole project (required for the defense).
 

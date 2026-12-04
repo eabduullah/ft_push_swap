@@ -42,7 +42,7 @@ push_swap/
 ├── tasks/
 │   ├── eabdulla_tasks.md     # personal 10-day plan
 │   ├── jaboulka_tasks.md     # personal 10-day plan
-│   └── toghader_tasks.md     # shared work
+│   └── together_tasks.md     # shared work
 │
 └── docs/
     ├── TREE.md               # this file

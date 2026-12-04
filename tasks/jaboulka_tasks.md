@@ -2,7 +2,7 @@
 
 Deadline: **10 days**. eabdulla's operations will reach you on **day 3**, so on day 2 work on pseudocode and normalization.
 
-## Day 1 (with eabdulla — see toghader_tasks.md)
+## Day 1 (with eabdulla — see together_tasks.md)
 - [ ] Setup repo, header, Makefile, README skeleton
 
 ## Day 2 — Preparation
@@ -20,7 +20,7 @@ Deadline: **10 days**. eabdulla's operations will reach you on **day 3**, so on 
 - [ ] Chunk sort: split the ranks into about √n chunks
 - [ ] Push each chunk to b, rotating to bring the right elements to the top
 - [ ] Bring the max back from b to a each time (choose `rb`/`rrb` wisely)
-- [ ] Integration 1 with eabdulla (see toghader_tasks.md)
+- [ ] Integration 1 with eabdulla (see together_tasks.md)
 
 ## Day 5 — Complex O(n log n)
 - [ ] Binary LSD radix sort: for each bit, `pb` if bit = 1, `ra` if bit = 0, then `pa` everything back
@@ -35,7 +35,7 @@ Deadline: **10 days**. eabdulla's operations will reach you on **day 3**, so on 
 - [ ] Write the complexity argument for the README: upper bounds for time and space in the push_swap model
 
 ## Day 7 — Integration 2
-- [ ] All 4 algorithms connected to eabdulla's flags (see toghader_tasks.md)
+- [ ] All 4 algorithms connected to eabdulla's flags (see together_tasks.md)
 - [ ] Verify every flag works for any size and any disorder
 
 ## Day 8 — Optimization (benchmarks)

@@ -2,7 +2,7 @@
 
 Deadline: **10 days**. This is the foundation jaboulka builds the algorithms on, so it must be ready **before Day 3 ends**.
 
-## Day 1 (with jaboulka — see toghader_tasks.md)
+## Day 1 (with jaboulka — see together_tasks.md)
 - [ ] Setup repo, header, Makefile, README skeleton
 
 ## Day 2 — Parsing and errors
@@ -25,7 +25,7 @@ Deadline: **10 days**. This is the foundation jaboulka builds the algorithms on,
   - strategy name + complexity class
   - total operations
   - count of each operation (sa, sb, ss, pa, pb, ra, rb, rr, rra, rrb, rrr)
-- [ ] Integration 1 with jaboulka (see toghader_tasks.md)
+- [ ] Integration 1 with jaboulka (see together_tasks.md)
 
 ## Day 5 — Main and strategy selector
 - [ ] `main.c`: parse → disorder → pick strategy → run → output (operations separated by `\n` and nothing else)
@@ -37,7 +37,7 @@ Deadline: **10 days**. This is the foundation jaboulka builds the algorithms on,
 - [ ] Script that computes the average/min/max number of operations over 100 and 500 numbers
 
 ## Day 7 — Integration 2
-- [ ] All flags work with jaboulka's 4 strategies (see toghader_tasks.md)
+- [ ] All flags work with jaboulka's 4 strategies (see together_tasks.md)
 
 ## Day 8 — Bonus: checker (only if the mandatory part is perfect)
 - [ ] `checker` program: reads operations from stdin (one per line, each ending with `\n`)
